@@ -15,7 +15,7 @@
     {
       "guid": "ocurrent-overview",
       "name": "OCurrent Overview",
-      "description": "This repository documents the structure and components of the OCurrent CI ecosystem, which underpins much of the OCaml project's continuous integration infrastructure. It serves as an entry point for understanding and contributing to the interconnected tools—such as ocaml-ci and opam-repo-ci—that Tarides helps maintain. It represents critical shared infrastructure that ensures the health and evolution of the OCaml package ecosystem.",
+      "description": "This repository documents the structure and components of the OCurrent CI ecosystem, which underpins much of the OCaml project's continuous integration infrastructure. It serves as an entry point for understanding and contributing to the interconnected tools--such as ocaml-ci and opam-repo-ci--that Tarides helps maintain. It represents critical shared infrastructure that ensures the health and evolution of the OCaml package ecosystem.",
       "webpageUrl": {
         "url": "https://github.com/ocurrent/overview",
         "wellKnown": "https://github.com/ocurrent/overview/blob/master/.well-known/funding-manifest-urls"
@@ -32,6 +32,28 @@
         "ci",
         "ocaml",
         "overview"
+      ]
+    },
+    {
+      "guid": "irmin",
+      "name": "Irmin",
+      "description": "Irmin is a distributed database built on the same principles as Git, designed to work in a variety of environments from web browsers to large-scale servers. Tarides maintains and develops Irmin as a key component for building distributed applications and storage systems in OCaml.",
+      "webpageUrl": {
+        "url": "https://github.com/mirage/irmin",
+        "wellKnown": "https://github.com/mirage/irmin/blob/main/.well-known/funding-manifest-urls"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/mirage/irmin",
+        "wellKnown": "https://github.com/mirage/irmin/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:ISC"
+      ],
+      "tags": [
+        "database",
+        "distributed-systems",
+        "ocaml",
+        "storage"
       ]
     }
   ],
