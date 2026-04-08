@@ -28,11 +28,11 @@ practical development tools backed by the latest research and
 innovation efforts. We develop and maintain core tools such as:
 
 - [VSCode](https://marketplace.visualstudio.com): Editor extension for OCaml.
-- [Opam](https://opam.ocaml.org): OCaml package manager tool and plugins.
+- [opam](https://opam.ocaml.org): OCaml package manager tool and plugins.
 - [Dune](https://github.com/ocaml/dune): OCaml build system.
 - [Merlin](https://github.com/ocaml/merlin): Modern IDE for OCaml.
-- [Odoc](https://github.com/ocaml/odoc): Documentation generator.
-- [OCamlformat](https://github.com/ocaml-ppx/ocamlformat): OCaml code formatter.
+- [`odoc`](https://github.com/ocaml/odoc): Documentation generator.
+- [OCamlFormat](https://github.com/ocaml-ppx/ocamlformat): OCaml code formatter.
 
 ### OCaml.org
 
